@@ -1,5 +1,6 @@
 # geoguard-ai-border-risk-analyzer
 AI Border Terrain Risk Analyzer
+<<<<<<< HEAD
 # GeoGuard – AI Border Terrain Risk Analyzer
 
 ## Overview
@@ -185,3 +186,5 @@ The final system demonstrates:
 ## License
 
 MIT License
+=======
+>>>>>>> 3a9aa49d39125922da69382edcc84398fee0b13b
